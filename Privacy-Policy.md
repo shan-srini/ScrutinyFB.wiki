@@ -1,0 +1,1 @@
+We DO NOT store any data whatsoever. We have no intent or even capability to do so. 
